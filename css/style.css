@@ -6,7 +6,7 @@
     --primary-purple: #a020c0;
     --accent-orange: #ffa03f;
     --dark-gray: #aabbcc;
-    --red-brown: #333333;
+    --grey-bg: #333333;
     --dark-blue: #002A59;
 }
 
@@ -19,7 +19,7 @@
 body {
     font-family: 'Roboto', sans-serif;
     color: var(--dark-gray);
-    background-color: var(--red-brown);
+    background-color: var(--grey-bg);
 }
 
 .container {
@@ -118,7 +118,7 @@ body {
 /* Carousel Section */
 .carousel-section {
     padding: 3rem 0;
-    background-color: var(--red-brown);
+    background-color: var(--grey-bg);
 }
 
 .carousel-section h2 {
@@ -233,7 +233,7 @@ body {
 
 /* Featured Projects */
 .featured-projects {
-    background-color: #f5f5f5;
+    background-color: var(--grey-bg);
     padding: 3rem 0;
 }
 
